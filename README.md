@@ -1,4 +1,4 @@
-# listwash
+# List-Wash
 
 **Self-hosted email list verification.** Wash a mailing list on your own
 machine — syntax checks, MX lookups, disposable-domain detection, and a polite
