@@ -1,5 +1,7 @@
 # List-Wash
 
+![List-Wash — Self-hosted email verification](.github/assets/listwash-social-preview.png)
+
 [![CI](https://github.com/ConStrut/listwash/actions/workflows/ci.yml/badge.svg)](https://github.com/ConStrut/listwash/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/listwash)](https://pypi.org/project/listwash/)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)](https://pypi.org/project/listwash/)
@@ -65,6 +67,29 @@ No outbound port 25? Run the passive tiers only (no probe identity needed):
 ```
 listwash verify leads.csv --no-smtp
 ```
+
+## Compared to the paid verifiers
+
+|  | listwash | ZeroBounce | NeverBounce |
+|---|---|---|---|
+| Price | free, MIT | credit-based, ≈$4–10 / 1,000¹ | credit-based, ≈$3–8 / 1,000¹ |
+| Your list | never leaves your machine | uploaded to their servers | uploaded to their servers |
+| Syntax / MX / disposable / role checks | yes | yes | yes |
+| SMTP mailbox probe + catch-all detection | yes | yes | yes |
+| Probes from | **your** IP, politely, over port 25 | their managed IP pools | their managed IP pools |
+| Works where port 25 is blocked | passive tiers only (`--no-smtp`) | yes | yes |
+| Engagement scoring, inbox-placement tests | no | yes (add-ons) | no |
+| Web dashboard, integrations, support SLA | no — CLI + Python API | yes | yes |
+| Data retention | yours; nothing to retain | per their policy | per their policy |
+
+¹ list prices at typical volumes, mid-2026 — check their sites.
+
+**When a paid service is the right call:** you have no machine with outbound
+port 25 anywhere (the passive tiers still work, but you lose the mailbox
+probe), you want engagement/activity scoring on top of deliverability, or you
+need an SLA and someone else's compliance paperwork. What they're selling
+beyond that is mostly the same DNS and SMTP mechanics this tool runs — minus
+the upload, the invoice, and the retention policy.
 
 ## How it works
 
