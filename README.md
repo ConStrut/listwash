@@ -1,5 +1,10 @@
 # listwash
 
+[![CI](https://github.com/ConStrut/listwash/actions/workflows/ci.yml/badge.svg)](https://github.com/ConStrut/listwash/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/listwash)](https://pypi.org/project/listwash/)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)](https://pypi.org/project/listwash/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 **Self-hosted email list verification.** Wash a mailing list on your own
 machine — syntax checks, MX lookups, disposable-domain detection, and a polite
 SMTP mailbox probe with catch-all detection — instead of paying a per-address
